@@ -1,0 +1,22 @@
+Mon Claude — installation
+=========================
+
+1. Glisse « Mon Claude » sur le dossier « Applications ».
+2. Ouvre-le depuis Applications (ou le Launchpad), puis garde-le dans le Dock :
+   clic droit sur son icône → Options → Garder dans le Dock.
+
+Il faut sur ce Mac :
+- Claude Code, installé et connecté à ton compte (commande « claude » dans le Terminal) ;
+- Python 3.10 ou plus (Homebrew : brew install python@3.12).
+
+Première ouverture : Mon Claude prépare Python (1 à 2 minutes, connexion Internet nécessaire).
+Les fois suivantes, il s'ouvre en quelques secondes.
+
+Si macOS refuse d'ouvrir l'app (« développeur non identifié ») : clic droit sur l'app → Ouvrir → Ouvrir.
+Elle est signée sur ce Mac, mais pas par un compte développeur Apple.
+
+Bon à savoir :
+- Fermer la fenêtre ne coupe pas Claude : les réponses continuent et les notifications arrivent.
+  Clique sur l'icône du Dock pour la retrouver. ⌘Q quitte vraiment.
+- Tes données restent sur ce Mac : ~/.dashboard-claude (réglages) et ~/Library/Application Support/Mon Claude (Python, journal).
+- Désinstaller : mets l'app à la corbeille. Tes données ne sont pas effacées.
